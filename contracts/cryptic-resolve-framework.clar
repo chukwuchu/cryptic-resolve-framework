@@ -1,0 +1,1 @@
+;; Cryptic-Resolve-Framework - Mysterious yet functional resolution system
